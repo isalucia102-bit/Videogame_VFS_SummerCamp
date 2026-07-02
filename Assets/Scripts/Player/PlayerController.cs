@@ -48,6 +48,7 @@ public class PlayerControler : MonoBehaviour
 
     private void UpdateAmigo()
     {
+        
         Vector2 mousePos = _input.MousePosition;
         Ray ray = _mainCam.ScreenPointToRay(new Vector3(mousePos.x, mousePos.y, 0f));
 
@@ -100,7 +101,7 @@ public class PlayerControler : MonoBehaviour
 
         _rb.linearVelocity = InputDir * _moveSpeed;
         Vector3 velAct = _animator.velocity;
-        _animator.SetFloat("Blend", _rb.linearVelocity.magnitude / _moveSpeed);
+        _animator.SetFloat("Blend", _rb.linearVelocity.magnitude / _moveSpeed); // 
 
 
     }
